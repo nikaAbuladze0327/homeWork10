@@ -1,0 +1,7 @@
+.drinks-ul li {
+  display: block;
+}
+
+.drinks-ul li.damale {
+  display: none;
+}
